@@ -44,7 +44,7 @@ class NumericProcessor(DataProcessor):
         if not self.validate(data):
             raise ValueError("Improper numeric data")
 
-        if isinstance(data, list):
+        if isinstance(data, (list, tuple)):
             for item in data:
                 self._data.append(str(item))
                 self._total_processed += 1
