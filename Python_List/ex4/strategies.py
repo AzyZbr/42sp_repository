@@ -10,7 +10,7 @@ class InvalidStrategyError(Exception):
 
 class BattleStrategy(ABC):
     @abstractmethod
-    def is_valid(self, creature: Creature) -> bool:
+    def validate(self, creature: Creature) -> bool:
         pass
 
     @abstractmethod
@@ -19,31 +19,27 @@ class BattleStrategy(ABC):
 
 
 class NormalStrategy(BattleStrategy):
-    def is_valid(self, creature: Creature) -> bool:
+    def validate(self, creature: Creature) -> bool:
         return isinstance(creature, Creature)
 
     def act(self, creature: Creature) -> None:
-        if not self.is_valid(creature):
-            raise InvalidStrategyError(
-                f"Invalid Creature '{creature.name}' "
-                "for this normal strategy"
-            )
-
-        print(creature.attack())
+        if not self.validate(creature):
+            raise InvalidStrategyError()
+        creature.attack()
 
 
 class AggressiveStrategy(BattleStrategy):
-    def is_valid(self, creature: Creature) -> bool:
+    def validate(self, creature: Creature) -> bool:
         return isinstance(creature, TransformCapability)
 
     def act(self, creature: Creature) -> None:
-        if not self.is_valid(creature):
+        if not self.validate(creature):
             raise InvalidStrategyError(
                 f"Invalid Creature '{creature.name}' "
                 "for this aggressive strategy"
             )
 
         if isinstance(creature, TransformCapability):
-            print(creature.transform())
-            print(creature.attack())
-            print(creature.revert())
+            creature.transform()
+            creature.attack()
+            creature.revert()
