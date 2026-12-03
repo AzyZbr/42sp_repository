@@ -35,7 +35,7 @@ class NumericProcessor(DataProcessor):
         if type(data) in (int, float):
             return True
 
-        if isinstance(data, list):
+        if isinstance(data, (list, tuple)):
             return all(type(item) in (int, float) for item in data)
 
         return False
