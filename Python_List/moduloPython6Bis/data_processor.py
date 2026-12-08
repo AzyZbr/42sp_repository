@@ -121,8 +121,9 @@ if __name__ == "__main__":
         "Test invalid ingestion of string 'foo' "
         "without prior validation:"
     )
+    invalid_data: Any = "foo"
     try:
-        numeric.ingest("foo")  # type: ignore[arg-type]
+        numeric.ingest(invalid_data)
     except ValueError as error:
         print(f"Got exception: {error}")
 
