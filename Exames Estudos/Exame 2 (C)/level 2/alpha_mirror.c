@@ -10,11 +10,11 @@ int	main(int argc, char **argv)
 		i = 0;
 		while (argv[1][i])
 		{
-			c = argv[1][i];
+			c = argv[1][i]; // c recebe arg
 			if (c >= 'a' && c <= 'z')
-				c = 'z' - (c - 'a');
+				c = 'z' - (c - 'a'); // se for igual fazemos z - (c - a)
 			else if (c >= 'A' && c <= 'Z')
-				c = 'Z' - (c - 'A');
+				c = 'Z' - (c - 'A'); // maiusculo.
 			write(1, &c, 1);
 			i++;
 		}

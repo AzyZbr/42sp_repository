@@ -12,13 +12,13 @@ int main(int argc, char **argv)
 			i++;
 		while (i > 0 && (argv[1][i - 1] == ' '
 				|| argv[1][i - 1] == '\t'))
-			i--; //se o i for meno que 0 ou na casa antes do final for igual a espaço e \t
-		start = i; // ele volta uma casa
+			i--; //se o i for menor que 0 e na casa antes do final for igual a espaço e \t
+		start = i; // define start como i ou seja ele começa do final.
 		while (i > 0 && argv[1][i - 1] != ' '
 				&& argv[1][i - 1] != '\t')
-			i--; // 
+			i--; // novamente um while com verificação, porem o i vai diminuindo.
 		write(1, &argv[1][i], start - i);
-	}
+	} // no primeiro write escrevemos e colocamos o start - i.
 	write(1, "\n", 1);
 	return (0);
 }

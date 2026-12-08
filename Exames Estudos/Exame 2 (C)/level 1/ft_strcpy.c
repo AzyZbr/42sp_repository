@@ -6,7 +6,7 @@
 /*   By: gproenca <gproenca@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 18:23:05 by gproenca          #+#    #+#             */
-/*   Updated: 2026/11/27 13:31:21 by gproenca         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:27:45 by gproenca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,19 +25,4 @@ char	*ft_strcpy(char *s1, char *s2)
 	}
 	*s1 = '\0'; // aqui falamos que se o nosso s1 for igual ao final, termina.
 	return (res); // retornamos o valor de s1.
-}
-
-char	*ft_strcpy(char *s1, char *s2)
-{
-	char	*res;
-
-	res = s1;
-	while (*s2)
-	{
-		*s1 = *s2;
-		s1++;
-		s2++;
-	}
-	*s1 = '\0';
-	return (res);
 }

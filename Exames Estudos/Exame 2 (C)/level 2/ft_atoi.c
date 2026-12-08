@@ -22,3 +22,4 @@ int	ft_atoi(char *str)
 	}
 	return (result * sign);
 }
+// atoi

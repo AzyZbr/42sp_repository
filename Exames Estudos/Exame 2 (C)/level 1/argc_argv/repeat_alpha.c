@@ -10,15 +10,15 @@ int	main(int argc, char **argv)
 	{
 		while (argv[1][i])
 		{
-			c = argv[1][i];
-			n = 1;
+			c = argv[1][i]; // damos a c o nosso argumento
+			n = 1; // definimos um valor ao number.
 			if (c >= 'a' && c <= 'z')
-				n = c - 'a' + 1;
+				n = c - 'a' + 1; // verificação e conta.
 			else if (c >= 'A' && c <= 'Z')
-				n = c - 'A' + 1;
-			while (n--)
-				write(1, &c, 1);
-			i++;
+				n = c - 'A' + 1; // versão maiuscula.
+			while (n--) // encanto nosso n foi --
+				write(1, &c, 1); // escrevemos
+			i++; // e andamos uma casa no while principal.
 		}
 	}
 	write(1, "\n", 1);

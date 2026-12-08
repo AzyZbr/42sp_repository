@@ -1,21 +1,21 @@
 char	*ft_strrev(char *str)
 {
-	int	i;
-	int	j;
-	char	temp;
+	int	i; // i
+	int	j; // j
+	char	temp; // swap
 
-	i = 0;
-	while (str[i])
-		i++;
-	i--;
-	j = 0;
-	while (j < i)
+	i = 0; // valor a i
+	while (str[i]) // se for real anda ao final
+		i++; 
+	i--; // volta uma
+	j = 0; // valor a j
+	while (j < i) // se j for menor que i
 	{
-		temp = str[j];
+		temp = str[j]; // swap com [i] [j]
 		str[j] = str[i];
 		str[i] = temp;
-		j++;
-		i--;
+		j++; // aumenta j
+		i--; // diminui i
 	}
-	return (str);
+	return (str); // retorna apenas str.
 }

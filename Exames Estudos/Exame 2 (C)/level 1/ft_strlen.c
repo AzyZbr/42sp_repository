@@ -6,7 +6,7 @@
 /*   By: gproenca <gproenca@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 18:17:35 by gproenca          #+#    #+#             */
-/*   Updated: 2026/11/27 13:30:09 by gproenca         ###   ########.fr       */
+/*   Updated: 2026/12/08 18:27:50 by gproenca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,19 +23,4 @@ int	ft_strlen(char *str)
 		i++;
 	}
 	return (len); // a gente retorna o contador.
-}
-
-int	ft_strlen(char *str)
-{
-	int	len;
-	int	i;
-
-	i = 0;
-	len = 0;
-	while (str[i])
-	{
-		len++;
-		i++;
-	}
-	return (len);
 }

@@ -1,17 +1,17 @@
 int	max(int *tab, unsigned int len)
 {
-	unsigned int	i;
-	int				maior;
+	unsigned int	i; // unsigned int i
+	int				maior; // maior
 
-	if (len == 0)
-		return (0);
-	i = 1;
-	maior = tab[0];
-	while (i < len)
+	if (len == 0) // se nosso len for igual a 0
+		return (0); // retorna 0
+	i = 1; // valor a i
+	maior = tab[0]; // passamos o valor de tab ao maior
+	while (i < len) // enquanto i for menor que len
 	{
-		if (tab[i] > maior)
-			maior = tab[i];
-		i++;
+		if (tab[i] > maior) // se tab for maior que maior
+			maior = tab[i]; // maior igual tab
+		i++; // aumenta uma casa
 	}
-	return (maior);
+	return (maior); // retorna o maior.
 }
